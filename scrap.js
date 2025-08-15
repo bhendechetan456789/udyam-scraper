@@ -12,7 +12,7 @@ async function getUdyamFormData() {
   const step1 = await page.evaluate(() => {
     let data = [];
     document.querySelectorAll("input, select").forEach((item) => {
-      if (item.type === "hidden") return; // hidden skip
+      if (item.type === "hidden") return; 
 
       let labelText = "";
       if (item.labels && item.labels.length > 0) {
